@@ -145,5 +145,5 @@ const GRILLES_DEPARTEMENTAUX = [
 // =====================================================================
 
 const MISE_A_JOUR = [
-  { libelle: "Mettre à jour les courses", url: "https://github.com/Tuzette/natation-lina/actions/workflows/maj-ffn.yml" },
+  { libelle: "Mettre à jour les courses", url: "https://github.com/Tuzette/natation-suivi-lina/actions/workflows/maj-ffn.yml" },
 ];
