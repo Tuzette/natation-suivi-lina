@@ -1,0 +1,1 @@
+const DERNIERE_MAJ = "2026-12-14T09:29:21Z";
