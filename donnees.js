@@ -20,8 +20,8 @@
 //  automatiquement par le site.
 //
 //  Les courses des nageuses qui ont un numéro FFN (iuf) sont récupérées
-//  automatiquement dans donnees-ffn.js (bouton en bas du site, puis
-//  « Run workflow » sur GitHub) : ne pas modifier ce fichier-là.
+//  automatiquement dans donnees-ffn.js (bouton en bas du site) : ne pas
+//  modifier ce fichier-là.
 // =====================================================================
 
 const NAGEURS = [
@@ -141,9 +141,10 @@ const GRILLES_DEPARTEMENTAUX = [
 // =====================================================================
 //  BOUTON DE MISE À JOUR (en bas du site)
 // =====================================================================
-//  Ouvre GitHub : cliquer ensuite sur « Run workflow ».
+//  Même bouton que le site natation-suivi : un clic met à jour les
+//  sites de Luka et de Lina en même temps (relais Cloudflare).
 // =====================================================================
 
 const MISE_A_JOUR = [
-  { libelle: "Mettre à jour les courses", url: "https://github.com/Tuzette/natation-suivi-lina/actions/workflows/maj-ffn.yml" },
+  { libelle: "Mettre à jour les courses", relais: "https://natation-maj.audrey-amstuz.workers.dev" },
 ];
